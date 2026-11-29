@@ -87,7 +87,7 @@
 章サブタイトル
 -----------------------------------------------*/
 
-.sub chapter {
+.sub-chapter  {
     position: relative;
     z-index: 1;
 
@@ -97,7 +97,7 @@
 
     color: #8c5f63;
 
-    font-size: 1rem;
+    font-size: 0.85rem;
 
     letter-spacing: 0.1em;
 }
