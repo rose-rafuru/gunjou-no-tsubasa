@@ -95,14 +95,17 @@
     margin: 80px 0 50px;
 }
 
+.sub-chapter::before,
+.sub-chapter::after {
+    color: #c7b8ad;
+}
+
 .sub-chapter::before {
-    content: "❦";
-    margin-right: 10px;
+    content: "──── ";
 }
 
 .sub-chapter::after {
-    content: "❦";
-    margin-left: 10px;
+    content: " ────";
 }
 
 /*---------------------------------------------
