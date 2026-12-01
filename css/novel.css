@@ -243,7 +243,7 @@
     .novel{
         padding: 15px 0px 25px 45px;
 
-        margin: 5px auto;
+        margin: 5px 0;
 
         background-image: url("../images/whiterose.png");
         background-repeat: repeat-y;
