@@ -51,6 +51,14 @@ header {
 	letter-spacing: 0.15em;
 }
 
+.site-title-fr{
+    display: block;
+    font-size: 0.45em;
+    letter-spacing: 0.2em;
+    color: #8a7a5b;
+    margin-bottom: 10px;
+}
+
 .subtitle {
 	margin-top: 12px;
 	font-size: 0.9rem;
@@ -316,8 +324,11 @@ h3 {
     .site-title{
     font-size: 1.3rem;
     letter-spacing: 0.08em;
-}
-
+	}
+	.site-title-fr{
+        font-size: 0.5em;
+        letter-spacing: 0.12em;
+    }
     .subtitle{
         font-size: 0.8rem;
         line-height: 1.8;
