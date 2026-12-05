@@ -240,15 +240,20 @@
         width: 100%;
     }
 
-    .novel{
-        padding: 15px 5px 25px 45px;
+    .page-frame{
+        margin: 10px;
+        padding: 15px;
+    }
 
-       margin: 0;
+    .novel{
+        padding: 15px 5px 25px 35px;
+
+        margin: 0;
 
         background-image: url("../images/whiterose.png");
         background-repeat: repeat-y;
         background-position: 5px 120px;
-        background-size: 40px;
+        background-size: 30px;
     }
 
     .novel::before {
