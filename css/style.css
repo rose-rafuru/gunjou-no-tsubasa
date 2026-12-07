@@ -41,14 +41,35 @@ header {
 
 	
 .site-title{
-	margin: 0;
+    margin: 0;
+    color: #4f5b4a;
+    font-size: 2.2rem;
+    font-weight: normal;
+    letter-spacing: 0.15em;
 
-	color: #4f5b4a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.site-title-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 
-	font-size: 2.2rem;
-	font-weight: normal;
+.title-rose{
+    width: 70px;
+    height: auto;
+    flex-shrink: 0;
+}
 
-	letter-spacing: 0.15em;
+.left-rose{
+    transform: rotate(-8deg);
+}
+
+.right-rose{
+    transform: scaleX(-1) rotate(-8deg);
 }
 
 .site-title-fr{
