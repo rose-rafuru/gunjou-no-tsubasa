@@ -387,4 +387,9 @@ h3 {
         margin: 15px;
         padding: 20px;
     }
+    
+    p{
+        margin: 1rem 0;
+    }
+
 }
