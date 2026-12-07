@@ -351,6 +351,10 @@ h3 {
         font-size: 0.65em;
         letter-spacing: 0.1em;
     }
+    
+    .title-rose{
+        width:65px;
+    }
 	
     .subtitle{
         font-size: 0.8rem;
