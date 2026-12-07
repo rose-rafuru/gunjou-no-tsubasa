@@ -343,7 +343,7 @@ h3 {
 @media (max-width: 768px){
 
      .site-title{
-        font-size: 2rem;
+        font-size: 1.8rem;
         letter-spacing: 0.06em;
     }
 
@@ -351,9 +351,9 @@ h3 {
         font-size: 0.65em;
         letter-spacing: 0.1em;
     }
-    
+
     .title-rose{
-        width:65px;
+        width:70px;
     }
 	
     .subtitle{
