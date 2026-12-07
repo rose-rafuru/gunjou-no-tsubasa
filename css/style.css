@@ -59,7 +59,7 @@ header {
 }
 
 .title-rose{
-    width: 70px;
+    width: 80px;
     height: auto;
     flex-shrink: 0;
 }
@@ -240,8 +240,8 @@ footer {
 .ornament {
 	text-align: center;
 	margin: 10px 0 25px;
-	color: #8c5f63;
-	font-size: 1.4rem;
+	color: #b89b5e;
+	font-size: 1.6rem;
 	letter-spacing: 0.3em;
 }
 
