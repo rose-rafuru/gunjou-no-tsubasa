@@ -375,6 +375,10 @@ h3 {
         column-gap: 0;
     }
 
+    .timeline-group h3{
+    margin-left: -8px;
+}
+
     h3{
         font-size: 1.2rem;
     }
