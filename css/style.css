@@ -382,4 +382,9 @@ h3 {
     .story-list li{
         padding: 12px 0;
     }
+    
+     .page-frame{
+        margin: 15px;
+        padding: 20px;
+    }
 }
