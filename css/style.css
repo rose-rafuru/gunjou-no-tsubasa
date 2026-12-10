@@ -172,7 +172,7 @@ p {
 }
 
 .story-list li {
-	padding: 15px 0;
+	padding: 10px 0;
 
 	border-bottom:
 		1px dotted #c9c0b2;
@@ -311,14 +311,17 @@ h3 {
 }
 
 .timeline-group h3{
-    color: #6b584b;
-    font-size: 1.1rem;
+    color: #7a664f;
+
+    font-size: 1.3rem;
     font-weight: normal;
+    letter-spacing: 0.05em;
 
-    border-left: 3px solid #b89b5e;
-    padding-left: 10px;
+    border-left: 4px solid #b89b5e;
+    padding-left: 14px;
 
-    margin-top: 0;
+    margin: 20px 0 8px;
+
     break-after: avoid;
 }
 
