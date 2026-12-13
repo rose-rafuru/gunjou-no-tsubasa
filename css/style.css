@@ -209,6 +209,12 @@ p {
     border: 1px solid #d8cfbf;
 }
 
+@media (min-width: 768px) {
+    .gallery img {
+        max-width: 480px;
+    }
+}
+
 
 .admin {
     font-size: 0.8rem;
