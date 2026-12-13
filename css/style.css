@@ -198,6 +198,11 @@ p {
 
 	gap: 25px;
 }
+@media (min-width: 768px) {
+    .gallery {
+        grid-template-columns: 520px 1fr;
+    }
+}
 
 .gallery img{
     width: 100%;
@@ -208,13 +213,6 @@ p {
     background: #fff;
     border: 1px solid #d8cfbf;
 }
-
-@media (min-width: 768px) {
-    .gallery img {
-        max-width: 480px;
-    }
-}
-
 
 .admin {
     font-size: 0.8rem;
