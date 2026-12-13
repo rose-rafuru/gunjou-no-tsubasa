@@ -203,7 +203,7 @@ p {
 
 @media (min-width: 768px) {
     .gallery {
-        grid-template-columns: 580px 1fr;
+        grid-template-columns: 500px 1fr;
     }
 }
 
