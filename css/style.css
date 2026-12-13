@@ -191,16 +191,19 @@ p {
 -----------------------------------------------*/
 
 .gallery {
-	display: grid;
-	
-	grid-template-columns:
-		repeat(auto-fit, minmax(200px, 1fr));
+    display: grid;
 
-	gap: 25px;
+    grid-template-columns:
+        repeat(auto-fit, minmax(200px, 1fr));
+
+    gap: 25px;
+
+    align-items: start;
 }
+
 @media (min-width: 768px) {
     .gallery {
-        grid-template-columns: 520px 1fr;
+        grid-template-columns: 580px 1fr;
     }
 }
 
