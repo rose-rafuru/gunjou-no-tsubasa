@@ -200,11 +200,13 @@ p {
 }
 
 .gallery img{
-	width: 100%;
-	
-	height: auto;
+    width: 100%;
+    height: auto;
+    display: block;
 
-	display: block;
+    padding: 6px;
+    background: #fff;
+    border: 1px solid #d8cfbf;
 }
 
 
