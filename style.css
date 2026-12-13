@@ -41,14 +41,43 @@ header {
 
 	
 .site-title{
-	margin: 0;
+    margin: 0;
+    color: #4f5b4a;
+    font-size: 2.2rem;
+    font-weight: normal;
+    letter-spacing: 0.15em;
 
-	color: #4f5b4a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.site-title-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 
-	font-size: 2rem;
-	font-weight: normal;
+.title-rose{
+    width: 80px;
+    height: auto;
+    flex-shrink: 0;
+}
 
-	letter-spacing: 0.15em;
+.left-rose{
+    transform: rotate(-8deg);
+}
+
+.right-rose{
+    transform: scaleX(-1) rotate(-8deg);
+}
+
+.site-title-fr{
+    display: block;
+    font-size: 0.6em;
+    letter-spacing: 0.2em;
+    color: #8a7a5b;
+    margin-bottom: 6px;
 }
 
 .subtitle {
@@ -169,13 +198,26 @@ p {
 
 	gap: 25px;
 }
+@media (min-width: 768px) {
+    .gallery {
+        grid-template-columns: 480px 1fr;
+    }
+}
 
 .gallery img{
-	width: 100%;
-	
-	height: auto;
+    width: 100%;
+    height: auto;
+    display: block;
 
-	display: block;
+    padding: 6px;
+    background: #fff;
+    border: 1px solid #d8cfbf;
+}
+
+@media (min-width: 768px) {
+    .gallery img {
+        max-width: 480px;
+    }
 }
 
 
@@ -185,6 +227,15 @@ p {
     margin: 0;
 }
 
+/*---------------------------------------------
+当サイトについて
+-----------------------------------------------*/
+.about-logo{
+    width:44px;
+    height:auto;
+    vertical-align:middle;
+    margin-right:10px;
+}
 
 /*---------------------------------------------
 フッター
@@ -211,8 +262,8 @@ footer {
 .ornament {
 	text-align: center;
 	margin: 10px 0 25px;
-	color: #8c5f63;
-	font-size: 1.4rem;
+	color: #b89b5e;
+	font-size: 1.6rem;
 	letter-spacing: 0.3em;
 }
 
@@ -231,7 +282,7 @@ footer {
 .corner {
     position: absolute;
     color: #b89b5e;
-    font-size: 30px;
+    font-size: 34px;
     line-height: 1;
 }
 
@@ -311,12 +362,53 @@ h3 {
 /*---------------------------------------------
 スマホ対応
 -----------------------------------------------*/
-@media (max-width: 768px) {
+@media (max-width: 768px){
+
+     header{
+        padding: 35px 10px 20px;
+    }
+
+    main{
+        padding: 30px 0 40px;
+    }
+
+    section{
+        margin-bottom: 40px;
+    } 
+
+    p{
+        margin: 0.7rem 0;
+    }
+
+    .site-title{
+        font-size: 1.8rem;
+        letter-spacing: 0.06em;
+    }
+    .site-title-text{
+         gap: 0;
+    }
+    .site-title-fr{
+        font-size: 0.65em;
+        letter-spacing: 0.1em;
+    }
+
+    .title-rose{
+        width:70px;
+    }
+	
+    .subtitle{
+        font-size: 0.8rem;
+        line-height: 1.8;
+    }
 
     .timeline-group{
         column-count: 1;
         column-gap: 0;
     }
+
+    .timeline-group h3{
+    margin-left: -8px;
+}
 
     h3{
         font-size: 1.2rem;
@@ -325,4 +417,15 @@ h3 {
     .story-list li{
         padding: 12px 0;
     }
+    
+     .page-frame{
+        margin: 15px;
+        padding: 20px;
+    }
+
+
+    h2{
+        margin-left: 0;
+    }
+
 }
