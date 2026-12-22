@@ -354,7 +354,21 @@ h3 {
     margin-top: 0.5rem;
 }
 
-
+/*---------------------------------------------
+ NEWマーク 
+-----------------------------------------------*/
+.new-mark {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 2px 7px;
+    background-color: #a84a59;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    vertical-align: middle;
+    letter-spacing: 1px;
+}
 /*---------------------------------------------
 スマホ対応
 -----------------------------------------------*/
