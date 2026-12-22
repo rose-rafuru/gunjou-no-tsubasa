@@ -366,6 +366,14 @@ h3 {
     vertical-align: middle;
     letter-spacing: 1px;
 }
+/* NEWの横の白薔薇 */
+.new-rose {
+    width: 24px;
+    height: auto;
+    margin-left: 3px;
+    vertical-align: middle;
+}
+
 /*---------------------------------------------
 スマホ対応
 -----------------------------------------------*/
