@@ -84,24 +84,28 @@
 
 <footer>
     <p>© Les Ailes d'Outremer | 群青の翼</p>
-<!--
+
     <p class="visitor">
         Visitors : <span id="visitor-count">...</span>
     </p>
--->
 </footer>
 
 </div>
 </div>
 
-<!--
 <script>
-fetch("https://api.countapi.xyz/hit/gunjou-no-tsubasa/home")
-  .then(response => response.json())
+fetch("https://countapi.mileshilliard.com/api/v1/hit/rose-rafuru-gunjou-no-tsubasa-home")
+  .then(response => {
+    if (!response.ok) throw new Error("Counter error");
+    return response.json();
+  })
   .then(data => {
-    document.getElementById("visitor-count").innerText = data.value;
+    document.getElementById("visitor-count").textContent = data.value;
+  })
+  .catch(() => {
+    document.getElementById("visitor-count").textContent = "取得できません";
   });
 </script>
-<!--
+
 </body>
 </html>
