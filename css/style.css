@@ -363,7 +363,7 @@ h3 {
 /*---------------------------------------------
  18禁マーク 
 -----------------------------------------------*/
-.protected mark {
+.protected-mark {
     display: inline-block;
     margin-left: 8px;
     color: #b0578c;
